@@ -1,4 +1,4 @@
-To set up on Ubuntu:
+To set up from scratch on Ubuntu:
 
 ```
 # Upgrade
