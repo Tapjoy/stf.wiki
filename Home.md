@@ -67,7 +67,7 @@ Type=simple
 User=tapjoy
 Group=tapjoy
 ExecStart=/home/tapjoy/run.sh
-KillMode=process
+KillMode=control-group
 Restart=on-failure
 
 [Install]
